@@ -1,5 +1,5 @@
 
-# FIAP
+# pelican
 
 ## Introduction
 
