@@ -1,5 +1,5 @@
 
-# pelican
+# Semantic
 
 ## Introduction
 
